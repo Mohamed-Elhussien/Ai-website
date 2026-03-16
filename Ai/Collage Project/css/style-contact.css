@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    scroll-behavior: smooth;
+    font-family: Roboto;
+    }
+nav{
+    padding:30px 200px;
+    background-color:  #1B4242;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+.logo{
+    text-decoration: none;
+    font-size: 50px;
+    color: white;
+}
+.nav-bar a{
+    margin: 14px;
+    font-size: 17px;
+    text-decoration: none;
+    color: white;
+    background-color: #112929;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+.nav-bar a:hover{
+    transition: 0.5s;
+    background-color: #9EC8B9;
+    color: #25352f;
+}
+body{
+    background-color: #092635;
+}
+.form_header{
+    text-align: center;
+    position:  relative;
+    top: 50px;
+    color: #82bba5;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.form_header h1{
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    color: #9EC8B9;
+}
+.form_header p{
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.the_big{
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    border-radius: 30px;
+    background-color:#739287;
+    max-width: 800px;
+    min-height: 800px;
+
+}
+.up-header{
+min-height: auto;
+position: relative;
+border-radius: 20px;
+margin-bottom: 15px;
+}
+.up-header h2{
+    position:relative;
+    top: 20px;
+    left: 200px;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #0d2020;
+}
+.up-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 50px;
+    height: 4px;
+    background: #739287;
+    border-radius: 2px;
+}
+.up-header p{
+    color: #23332d;
+    position:relative;
+    top: 10px;
+    left: 200px;
+    max-width: 410px;
+    margin-bottom: 20px;
+}
+.star{
+    color: red;
+}
+
+.form-set{
+position: relative;
+top: 10px;
+left: 200px;
+width: 200 ;
+margin-bottom: 30px;
+
+}
+.form-set input{
+    width: 50%;
+    padding: 16px 20px;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    background: white;
+    color: #333;
+}
+.form-set textarea{
+    width: 50%;
+    height:100%;
+    padding: 16px 20px;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    background: white;
+    color: #333;
+    min-height: 150px;
+    resize: vertical;
+}
+.submit-btn {
+            background: #1B4242;
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 1.1rem;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50%;
+            margin-top: 10px;
+            letter-spacing: 0.5px;
+            margin: auto;
+        }
+.submit-btn:hover {
+background:#348383;
+transform: translateY(-px);
+transition: 0.2s;
+scale: 1.05
+}
+.end{
+  margin: auto;
+  margin-top:40px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #9ec8b9;
+  width:600px;
+}
